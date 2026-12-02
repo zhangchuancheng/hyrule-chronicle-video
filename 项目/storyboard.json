@@ -1,0 +1,469 @@
+{
+  "opening": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "年幼的林克和塞尔达在庭院重逢"
+    },
+    {
+      "image": "art/court_face.png",
+      "anchor": "眼前的公主",
+      "description": "公主探身，看向她眼前的少年"
+    },
+    {
+      "image": "art/court_ocarina.png",
+      "anchor": "同一场冒险",
+      "description": "少年手中的蓝色陶笛，连接了几个时代"
+    }
+  ],
+  "ending": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "回到开头的庭院"
+    },
+    {
+      "image": "art/court_victory.png",
+      "anchor": "他和塞尔达一起",
+      "description": "林克记得解救海拉鲁的那一天"
+    },
+    {
+      "image": "art/court_face.png",
+      "anchor": "可眼前这位",
+      "description": "眼前的公主还没有经历决战"
+    },
+    {
+      "image": "art/court_wait.png",
+      "anchor": "成年线的人们",
+      "description": "勇者离开以后，人们仍望着空城门"
+    },
+    {
+      "image": "art/court_ocarina.png",
+      "anchor": "就是这个",
+      "description": "回到少年掌中的时之笛"
+    }
+  ],
+  "elsewhere": [
+    {
+      "image": "art/side_warriors.png",
+      "anchor": "",
+      "description": "蓝色披巾与集结在城桥上的旗帜"
+    },
+    {
+      "image": "art/side_cadence.png",
+      "anchor": "海拉鲁的节奏",
+      "description": "乐器与沿节拍发亮的踏步"
+    },
+    {
+      "image": "art/side_tingle.png",
+      "anchor": "它们各有自己的故事",
+      "description": "绘制地图的汀格尔乘气球远行"
+    }
+  ],
+  "sky": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "云上家乡与飞鸟"
+    },
+    {
+      "image": "art/sky_tempest.png",
+      "anchor": "龙卷风卷走了塞尔达",
+      "description": "赤红巨鸟掠过云层，龙卷风将红丝带卷入风眼"
+    },
+    {
+      "image": "art/sky_forge.png",
+      "anchor": "女神之剑",
+      "description": "神圣光芒照亮新铸成的大师之剑"
+    },
+    {
+      "image": "art/sky_storm.png",
+      "anchor": "海拉鲁王国的建立",
+      "description": "暮色中，云上居民的城镇静静立在浮岛上"
+    }
+  ],
+  "minish": [
+    {
+      "image": "art/minish_stone.png",
+      "anchor": "",
+      "description": "花瓣飞舞的庭院中，林克仰望变成石像的公主"
+    },
+    {
+      "image": "original",
+      "anchor": "林克缩到草叶那么小",
+      "description": "林克缩小后，在叶片下发现小人族的居所"
+    },
+    {
+      "image": "art/minish_forge.png",
+      "anchor": "这条故事里",
+      "description": "小人族围着工作台，欣赏刚修复的四支剑"
+    }
+  ],
+  "four": [
+    {
+      "image": "art/four_seal.png",
+      "anchor": "",
+      "description": "紫色封印碎落在木门前，神殿的门已经敞开"
+    },
+    {
+      "image": "original",
+      "anchor": "另一代林克拔起四支剑",
+      "description": "四个不同颜色的林克围绕同一把剑"
+    },
+    {
+      "image": "art/four_rescue.png",
+      "anchor": "一起救回公主",
+      "description": "四位林克打开囚塔，公主走向晨光"
+    }
+  ],
+  "ocarina": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "时之神殿的大师之剑"
+    },
+    {
+      "image": "art/ocarina_grown.png",
+      "anchor": "再睁开眼",
+      "description": "七年后，醒来的林克凝视已经长大的手"
+    },
+    {
+      "image": "art/ocarina_duel.png",
+      "anchor": "加侬多夫掌控着海拉鲁",
+      "description": "黑暗宫殿里的管风琴，远处坐着占据海拉鲁的加侬多夫"
+    }
+  ],
+  "majora": [
+    {
+      "image": "art/majora_court.jpg",
+      "anchor": "",
+      "description": "回望庭院，林克向年幼的公主示警"
+    },
+    {
+      "image": "art/majora_woods.png",
+      "anchor": "后来在寻找朋友",
+      "description": "林克骑马穿过迷雾森林，踏上寻找朋友的路"
+    },
+    {
+      "image": "original",
+      "anchor": "月亮三天后就要坠落",
+      "description": "危险的月亮正缓缓接近时钟镇"
+    },
+    {
+      "image": "art/majora_music.png",
+      "anchor": "他一次次吹响笛子",
+      "description": "蓝色陶笛响起，时钟的指针与光线逆转"
+    }
+  ],
+  "twilight": [
+    {
+      "image": "art/twilight_village.png",
+      "anchor": "",
+      "description": "牧童从木桥边看向奥尔登村，暮光正在笼罩远处的房屋"
+    },
+    {
+      "image": "original",
+      "anchor": "变成一匹狼",
+      "description": "化身为狼的林克与米多娜在暮色中相遇"
+    },
+    {
+      "image": "art/twilight_disc.png",
+      "anchor": "穿过光与影",
+      "description": "沙漠高台上的影之镜，映出通往影之世界的门"
+    }
+  ],
+  "fourplus": [
+    {
+      "image": "art/fourplus_blade.png",
+      "anchor": "",
+      "description": "庭院晨光落在嵌着四色宝石的四支剑上"
+    },
+    {
+      "image": "original",
+      "anchor": "四个林克追查暗影林克",
+      "description": "四位林克一同追踪暗影林克"
+    },
+    {
+      "image": "art/fourplus_ganon.png",
+      "anchor": "最后把持有三叉戟的加侬",
+      "description": "空荡大厅只剩加侬的三叉戟与正在合拢的四色封印"
+    }
+  ],
+  "wind": [
+    {
+      "image": "art/wind_wait.png",
+      "anchor": "",
+      "description": "村民提灯等待勇者，远处的城堡已被阴云笼罩"
+    },
+    {
+      "image": "art/court_ocarina.png",
+      "anchor": "可林克已经回到了童年",
+      "description": "回望少年手里的时之笛，勇者已经离开"
+    },
+    {
+      "image": "art/wind_submerged.png",
+      "anchor": "旧王国沉入海底",
+      "description": "水下的城堡与街巷，鱼群游过王国的高塔"
+    },
+    {
+      "image": "original",
+      "anchor": "为了救妹妹",
+      "description": "海岛少年登上红狮子王号"
+    }
+  ],
+  "hourglass": [
+    {
+      "image": "art/hourglass_depart.png",
+      "anchor": "",
+      "description": "林克和泰特拉在甲板上远望"
+    },
+    {
+      "image": "original",
+      "anchor": "一艘幽灵船",
+      "description": "残破的幽灵船在雾中靠近"
+    },
+    {
+      "image": "art/hourglass_search.png",
+      "anchor": "林克跟着船长",
+      "description": "林克与船长在小汽船的舵轮边寻找泰特拉"
+    }
+  ],
+  "tracks": [
+    {
+      "image": "art/tracks_country.png",
+      "anchor": "",
+      "description": "铁路穿过新海拉鲁的村庄和王城"
+    },
+    {
+      "image": "original",
+      "anchor": "又一代林克",
+      "description": "蒸汽火车穿过平原"
+    },
+    {
+      "image": "art/tracks_spirit.png",
+      "anchor": "载着只剩灵魂",
+      "description": "灵体塞尔达在驾驶室里为林克指路"
+    }
+  ],
+  "past": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "阴云中的暗世界城堡与封印"
+    },
+    {
+      "image": "art/past_call.png",
+      "anchor": "许多年后",
+      "description": "绿衣少年提灯推门，走进公主求救的雨夜"
+    },
+    {
+      "image": "art/past_mirror.png",
+      "anchor": "他穿梭光暗两界",
+      "description": "林克越过闪光的镜之门，与暗世界的加侬对峙"
+    }
+  ],
+  "dream": [
+    {
+      "image": "art/dream_storm.png",
+      "anchor": "",
+      "description": "风暴掀翻小船，林克抱紧折损的桅杆"
+    },
+    {
+      "image": "original",
+      "anchor": "山顶的巨蛋",
+      "description": "云影中的岛峰上躺着风之鱼的巨蛋"
+    },
+    {
+      "image": "art/dream_awake.png",
+      "anchor": "可眼前这整座岛",
+      "description": "风之鱼展翅升空，被留在海面的林克望着渐渐消失的岛"
+    }
+  ],
+  "seasons": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "四季并存的树与树下的四季之杖"
+    },
+    {
+      "image": "art/seasons_din.png",
+      "anchor": "大地之章里",
+      "description": "红发巫女丁被魔法旋风卷走"
+    },
+    {
+      "image": "art/seasons_rod.png",
+      "anchor": "林克用四季之杖",
+      "description": "林克在树桩上举杖，水面凝成可以走过的冰桥"
+    }
+  ],
+  "ages": [
+    {
+      "image": "art/ages_pool.png",
+      "anchor": "",
+      "description": "时空巫女所在的林间泉水泛起紫影"
+    },
+    {
+      "image": "original",
+      "anchor": "林克弹奏竖琴",
+      "description": "竖琴把残破与完整的两座塔连接起来"
+    },
+    {
+      "image": "art/ages_flames.png",
+      "anchor": "两章联动",
+      "description": "联动结局的仪式开始，神殿里燃起三簇火焰"
+    }
+  ],
+  "worlds": [
+    {
+      "image": "art/c_worlds_portrait.png",
+      "anchor": "",
+      "description": "尤迦用法杖把贤者变成墙上的肖像"
+    },
+    {
+      "image": "original",
+      "anchor": "新的林克",
+      "description": "林克化成壁画，在墙面移动"
+    },
+    {
+      "image": "art/c_worlds_lorule.png",
+      "anchor": "从墙上的裂缝",
+      "description": "林克穿过裂隙，在洛拉鲁望见异国城堡"
+    }
+  ],
+  "trio": [
+    {
+      "image": "art/c_trio_dress.png",
+      "anchor": "",
+      "description": "公主在华服之间拉扯脱不下来的紧身衣"
+    },
+    {
+      "image": "original",
+      "anchor": "三名勇者",
+      "description": "三名勇者叠起人梯"
+    },
+    {
+      "image": "art/c_trio_witch.png",
+      "anchor": "一起找魔女",
+      "description": "三名勇者迎向手持阳伞的魔女"
+    }
+  ],
+  "echoes": [
+    {
+      "image": "art/c_echoes_rift.png",
+      "anchor": "",
+      "description": "林克被紫色裂缝吞没，塞尔达伸手看向他"
+    },
+    {
+      "image": "original",
+      "anchor": "她用法杖",
+      "description": "塞尔达召唤桌子，拼出越过裂缝的路"
+    },
+    {
+      "image": "art/c_echoes_rescue.png",
+      "anchor": "把失踪的人",
+      "description": "获救的村民归来，与家人重逢"
+    }
+  ],
+  "original": [
+    {
+      "image": "original",
+      "anchor": "",
+      "description": "初代林克从洞中老人手里接过木剑"
+    },
+    {
+      "image": "art/c_original_wisdom.png",
+      "anchor": "塞尔达把智慧",
+      "description": "塞尔达将智慧三角力量拆成碎片"
+    },
+    {
+      "image": "art/c_original_ganon.png",
+      "anchor": "逐块寻回",
+      "description": "林克带着盾牌和剑进入加侬的地下厅堂"
+    }
+  ],
+  "link2": [
+    {
+      "image": "art/c_link2_mark.png",
+      "anchor": "",
+      "description": "十六岁的林克发现自己手背上的三角形印记"
+    },
+    {
+      "image": "original",
+      "anchor": "得知宫里",
+      "description": "古代公主仍沉睡在王宫"
+    },
+    {
+      "image": "art/c_link2_awaken.png",
+      "anchor": "勇气三角力量",
+      "description": "古代公主第一次睁开眼睛，在床边看见林克"
+    }
+  ],
+  "war": [
+    {
+      "image": "art/c_war_founders.png",
+      "anchor": "",
+      "description": "劳鲁与索尼娅眺望刚刚建立的海拉鲁"
+    },
+    {
+      "image": "original",
+      "anchor": "来自未来的塞尔达",
+      "description": "封印战争中，劳鲁向魔王伸出手"
+    },
+    {
+      "image": "art/c_war_seal.png",
+      "anchor": "劳鲁以自身",
+      "description": "洞窟里，劳鲁以右手光芒封住加侬多夫"
+    }
+  ],
+  "calamity": [
+    {
+      "image": "art/c_calamity_fall.png",
+      "anchor": "",
+      "description": "守望者目睹怨念笼罩海拉鲁城堡"
+    },
+    {
+      "image": "original",
+      "anchor": "一只小守护者",
+      "description": "小守护者穿越时间，出现在战火中"
+    },
+    {
+      "image": "art/c_calamity_champions.png",
+      "anchor": "为四英杰",
+      "description": "四英杰在同一片天光下并肩而立"
+    }
+  ],
+  "breath": [
+    {
+      "image": "art/c_breath_zelda.png",
+      "anchor": "",
+      "description": "城堡里，塞尔达独自举起金光压制灾厄"
+    },
+    {
+      "image": "art/c_breath_shrine.png",
+      "anchor": "一百年后",
+      "description": "林克在复苏神庙的蓝色池水中苏醒"
+    },
+    {
+      "image": "original",
+      "anchor": "他沿着一张张照片",
+      "description": "林克走出神庙，望向旷野和城堡"
+    }
+  ],
+  "tears": [
+    {
+      "image": "art/c_tears_cavern.png",
+      "anchor": "",
+      "description": "塞尔达举起火把，和林克走入城堡下的古老遗迹"
+    },
+    {
+      "image": "art/c_tears_fall.png",
+      "anchor": "魔王苏醒",
+      "description": "地面崩裂，林克伸出的手没能拉住塞尔达"
+    },
+    {
+      "image": "original",
+      "anchor": "她化为白龙",
+      "description": "天空群岛与掠过海拉鲁苍穹的白龙"
+    }
+  ]
+}

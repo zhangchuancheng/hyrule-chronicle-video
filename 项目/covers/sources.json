@@ -1,0 +1,158 @@
+{
+  "sky": {
+    "file": "sky.jpg",
+    "edition": "北美 Wii 版",
+    "source": "https://www.gametdb.com/Wii/SOUE01",
+    "asset": "https://art.gametdb.com/wii/cover/US/SOUE01.png"
+  },
+  "minish": {
+    "file": "minish.jpg",
+    "edition": "北美 GBA 版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20%28USA%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20%28USA%29.png"
+  },
+  "four": {
+    "file": "four.jpg",
+    "edition": "北美 GBA《众神的三角力量＋四支剑》合辑",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past_and_Four_Swords",
+    "asset": "https://upload.wikimedia.org/wikipedia/en/8/83/The_Legend_of_Zelda_A_Link_to_the_Past_%26_Four_Swords_Game_Cover.jpg"
+  },
+  "ocarina": {
+    "file": "ocarina.jpg",
+    "edition": "北美 N64 版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png"
+  },
+  "majora": {
+    "file": "majora.jpg",
+    "edition": "北美 N64 收藏版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png"
+  },
+  "twilight": {
+    "file": "twilight.jpg",
+    "edition": "北美 GameCube 版",
+    "source": "https://www.gametdb.com/Wii/GZ2E01",
+    "asset": "https://art.gametdb.com/wii/cover/US/GZ2E01.png"
+  },
+  "fourplus": {
+    "file": "fourplus.jpg",
+    "edition": "北美 GameCube 版",
+    "source": "https://www.gametdb.com/Wii/G4SE01",
+    "asset": "https://art.gametdb.com/wii/cover/US/G4SE01.png"
+  },
+  "wind": {
+    "file": "wind.jpg",
+    "edition": "GameCube 北美版",
+    "source": "https://www.nintendolife.com/games/gamecube/legend_of_zelda_the_wind_waker",
+    "asset": "https://images.nintendolife.com/90cc1cac556c5/original.jpg"
+  },
+  "hourglass": {
+    "file": "hourglass.jpg",
+    "edition": "Nintendo DS 北美版",
+    "source": "https://www.nintendolife.com/games/ds/legend_of_zelda_phantom_hourglass",
+    "asset": "https://images.nintendolife.com/2f0d4cdbf1eed/original.jpg"
+  },
+  "tracks": {
+    "file": "tracks.jpg",
+    "edition": "Nintendo DS 北美版",
+    "source": "https://www.nintendolife.com/games/ds/legend_of_zelda_spirit_tracks",
+    "asset": "https://images.nintendolife.com/831e519e6287e/original.jpg"
+  },
+  "past": {
+    "source": "https://www.nintendolife.com/games/snes/legend_of_zelda_a_link_to_the_past",
+    "asset": "https://images.nintendolife.com/4e4ac48fbf2e7/original.jpg",
+    "edition": "Super NES 北美版",
+    "file": "past.jpg"
+  },
+  "dream": {
+    "file": "dream.jpg",
+    "edition": "Game Boy 北美版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Game_Boy/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Link%27s%20Awakening%20%28USA%2C%20Europe%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Link%27s%20Awakening%20%28USA%2C%20Europe%29.png"
+  },
+  "seasons": {
+    "file": "seasons.jpg",
+    "edition": "Game Boy Color 北美版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28USA%2C%20Australia%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28USA%2C%20Australia%29.png"
+  },
+  "ages": {
+    "file": "ages.jpg",
+    "edition": "Game Boy Color 北美版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28USA%2C%20Australia%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20%28USA%2C%20Australia%29.png"
+  },
+  "worlds": {
+    "file": "worlds.jpg",
+    "edition": "Nintendo 3DS 北美版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20Between%20Worlds%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20Between%20Worlds%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+  },
+  "trio": {
+    "file": "trio.jpg",
+    "edition": "Nintendo 3DS 北美版",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/blob/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Tri%20Force%20Heroes%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+    "asset": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Tri%20Force%20Heroes%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+  },
+  "echoes": {
+    "edition": "Nintendo Switch 港台中文版",
+    "source": "https://www.nintendo.com/hk/switch/bdgea/",
+    "asset": "https://www.nintendo.com/hk/switch/bdgea/assets/img/top/product_package.webp",
+    "file": "echoes.jpg"
+  },
+  "original": {
+    "file": "original.jpg",
+    "edition": "NES 美版 Classic Series 再版",
+    "source": "https://www.zeldaxtreme.com/legend-of-zelda/box-art/",
+    "asset": "https://www.zeldaxtreme.com/images/z1/box_front.jpg"
+  },
+  "link2": {
+    "file": "link2.jpg",
+    "edition": "NES 美版 Classic Series 再版",
+    "source": "https://www.zeldaxtreme.com/adventure-of-link/box-art/",
+    "asset": "https://www.zeldaxtreme.com/images/z2/box_front.jpg"
+  },
+  "war": {
+    "file": "war.jpg",
+    "edition": "Switch 2 美版",
+    "source": "https://www.zeldaxtreme.com/hyrule-warriors-age-of-imprisonment/box-art/",
+    "asset": "https://www.zeldaxtreme.com/img/press/hwaoi/box-1280.webp"
+  },
+  "calamity": {
+    "file": "calamity.jpg",
+    "edition": "Switch 美版",
+    "source": "https://www.zeldaxtreme.com/hyrule-warriors-age-of-calamity/box-art/",
+    "asset": "https://www.zeldaxtreme.com/img/press/hwaoc/box-1280.webp"
+  },
+  "breath": {
+    "file": "breath.jpg",
+    "edition": "美版 Nintendo Switch",
+    "source": "https://www.gametdb.com/Switch/AAAAA",
+    "asset": "https://art.gametdb.com/switch/coverHQ/US/AAAAA.jpg"
+  },
+  "tears": {
+    "file": "tears.jpg",
+    "edition": "Switch 美版",
+    "source": "https://www.gametdb.com/Switch/AXN7A",
+    "asset": "https://art.gametdb.com/switch/coverHQ/US/AXN7A.jpg"
+  },
+  "warriors": {
+    "file": "warriors.jpg",
+    "edition": "Wii U 美版",
+    "source": "https://www.zeldaxtreme.com/hyrule-warriors/box-art/",
+    "asset": "https://www.zeldaxtreme.com/img/press/hw/box-1280.webp"
+  },
+  "cadence": {
+    "file": "cadence.jpg",
+    "edition": "Switch 美版",
+    "source": "https://www.zeldaxtreme.com/cadence-of-hyrule/box-art/",
+    "asset": "https://www.zeldaxtreme.com/img/press/coh/box-1280.webp"
+  },
+  "tingle": {
+    "file": "tingle.jpg",
+    "edition": "DS 欧版",
+    "source": "https://www.nintendolife.com/games/ds/freshly-picked_tingles_rosy_rupeeland",
+    "asset": "https://images.nintendolife.com/abd41e4dd03bd/original.jpg"
+  }
+}
